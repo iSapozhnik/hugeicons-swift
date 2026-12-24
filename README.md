@@ -15,7 +15,7 @@ This Swift package wraps the free Hugeicons source package: `@hugeicons/core-fre
 - **Pixel Perfect Grid**: Built on a 24x24 grid for crisp rendering at any size
 - **Customizable**: Easily adjust colors, sizes, and styles to match your design needs
 
-![Hugeicons Icons](https://raw.githubusercontent.com/hugeicons/react/main/assets/icons.png)
+![Hugeicons Icons](https://github.com/hugeicons/hugeicons/raw/main/assets/banner.png)
 
 ## For Developers (Using Icons)
 
